@@ -1,5 +1,14 @@
-# 🚗 야무지니 PID Self-Balancing Car Wiki 입니다 🚗 
+# 🚗 야무지니 PID Self-Balancing Car Wiki 입니다 🚗   
 
+***
+
+## 🔍 키트 설명
+PID 제어를 이용해 두 바퀴로 서있는 Self-Balancing Car입니다.
+학생들은 키트를 통해 PID 제어와 아두이노, 스텝모터의 사용법에 대해 배울 수 있습니다! 
+<br><br/>
+
+------------
+## 🔍 Wiki 목차
 + ### 🔧 조립하기 🔧  
   
   + 조립서 모두 보기

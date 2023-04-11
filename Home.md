@@ -22,7 +22,7 @@ PID 제어를 이용해 두 바퀴로 서있는 Self-Balancing Car입니다.
 
 + ### 💻 코드 넣기 💻 
 
-  + Github에서 파일 다운 받기
+  + [Github에서 코드 다운 받기](https://github.com/melona0826/Self-Balancing-Car/wiki/%F0%9F%92%BB-%EC%BD%94%EB%93%9C%EB%84%A3%EA%B8%B0-%7C-Github%EC%97%90%EC%84%9C-%EC%BD%94%EB%93%9C-%EB%8B%A4%EC%9A%B4%EB%B0%9B%EA%B8%B0)
 
   + 아두이노에서 라이브러리 다운 받기
 

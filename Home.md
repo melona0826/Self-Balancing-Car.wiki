@@ -26,7 +26,7 @@ PID 제어를 이용해 두 바퀴로 서있는 Self-Balancing Car입니다.
 
   + 아두이노에서 라이브러리 다운 받기
 
-  + 아두이노 보드 설정하기
+  + [아두이노 보드 설정하기](https://github.com/melona0826/Self-Balancing-Car/wiki/%F0%9F%92%BB-%EB%B3%B4%EB%93%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
 
 + ### ⚠️ 문제가 있어요 ⚠️

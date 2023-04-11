@@ -31,7 +31,7 @@ PID 제어를 이용해 두 바퀴로 서있는 Self-Balancing Car입니다.
 
 + ### ⚠️ 문제가 있어요 ⚠️
 
-  + 아두이노에서 업로드가 안돼요
+  + [아두이노에서 업로드가 되지 않아요](https://github.com/melona0826/Self-Balancing-Car/wiki/%E2%9A%A0%EF%B8%8F-%EB%AC%B8%EC%A0%9C%EA%B0%80-%EC%9E%88%EC%96%B4%EC%9A%94-%7C-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8%EC%97%90-%EC%97%85%EB%A1%9C%EB%93%9C-%EB%90%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%9A%94)
 
   + 스텝모터가 돌지 않아요
  

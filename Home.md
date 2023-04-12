@@ -17,9 +17,9 @@ PID 제어를 이용해 두 바퀴로 서있는 Self-Balancing Car입니다.
 
 + ### ⚡ 회로 연결하기 ⚡  
 
-  + [1. 스텝모터 드라이버 연결하기](https://github.com/melona0826/Self-Balancing-Car/wiki/%E2%9A%A1-%ED%9A%8C%EB%A1%9C-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0-%7C-1-%EC%8A%A4%ED%85%9D%EB%AA%A8%ED%84%B0-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
+  + [1. 스텝모터 드라이버 연결하기](https://github.com/melona0826/Self-Balancing-Car/wiki/%E2%9A%A1-%ED%9A%8C%EB%A1%9C-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0-%7C-1.-%EC%8A%A4%ED%85%9D%EB%AA%A8%ED%84%B0-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
 
-  + [2. 아두이노 나노 연결하기](https://github.com/melona0826/Self-Balancing-Car/wiki/%E2%9A%A1-%ED%9A%8C%EB%A1%9C-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0-%7C-2-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%EB%82%98%EB%85%B8-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
+  + [2. 아두이노 나노 연결하기](https://github.com/melona0826/Self-Balancing-Car/wiki/%E2%9A%A1-%ED%9A%8C%EB%A1%9C-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0-%7C-2.-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%EB%82%98%EB%85%B8-%EC%97%B0%EA%B2%B0%ED%95%98%EA%B8%B0)
 
   + 스텝모터 연결하기
 

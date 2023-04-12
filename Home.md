@@ -34,7 +34,7 @@ PID 제어를 이용해 두 바퀴로 서있는 Self-Balancing Car입니다.
 
   + [Github에서 코드 다운 받기](https://github.com/melona0826/Self-Balancing-Car/wiki/%F0%9F%92%BB-%EC%BD%94%EB%93%9C%EB%84%A3%EA%B8%B0-%7C-Github%EC%97%90%EC%84%9C-%EC%BD%94%EB%93%9C-%EB%8B%A4%EC%9A%B4%EB%B0%9B%EA%B8%B0)
 
-  + 아두이노에서 라이브러리 다운 받기
+  + [아두이노 라이브러리 다운 받기](https://github.com/melona0826/Self-Balancing-Car/wiki/%F0%9F%92%BB-%EC%BD%94%EB%93%9C-%EB%84%A3%EA%B8%B0-%7C-%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%8B%A4%EC%9A%B4-%EB%B0%9B%EA%B8%B0)
 
   + [아두이노 보드 설정하기](https://github.com/melona0826/Self-Balancing-Car/wiki/%F0%9F%92%BB-%EC%BD%94%EB%93%9C%EB%84%A3%EA%B8%B0-%7C-%EB%B3%B4%EB%93%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
